@@ -19,7 +19,7 @@ A developer who builds things, studies, and occasionally chats about it all.
 | | |
 |---|---|
 | **[RAMBar](https://github.com/TSK2/RAMBar)** | macOS menu-bar RAM monitor — memory pressure dot + usage %, quit memory-hungry apps in one click · Swift / AppKit · [Download](https://github.com/TSK2/RAMBar/releases/latest) |
-| **HoneyGuard** | Multi-cloud honeypot with AI-based auto-blocking dashboard (capstone project, in progress) |
+| **[HoneyGuard](https://github.com/TSK2/HoneyGuard)** | Multi-cloud honeypot with a lightweight INT8 NLP judge that auto-blocks attackers · Python / DistilBERT (ONNX) · [Model card](https://github.com/TSK2/HoneyGuard/blob/main/docs/MODEL_CARD.md) |
 | **PokeKkang** | 3D tilt holographic card-pack iOS app (in development) |
 
 <p>
